@@ -17,6 +17,54 @@
 [![Open Source](https://img.shields.io/badge/Open%20Source-Open%20Source-brightgreen.svg)](https://opensource.org/)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+[![Python CI](https://github.com/KuantumBS/grikod//actions/workflows/python_ci.yml/badge.svg?branch=main)](https://github.com/KuantumBS/grikod//actions/workflows/python_ci.yml)
+[![codecov](https://codecov.io/gh/KuantumBS/grikod/graph/badge.svg?token=AQHUAMY4RJ)](https://codecov.io/gh/KuantumBS/grikod)
+[![Documentation Status](https://readthedocs.org/projects/grikod/badge/?version=latest)](https://grikod.readthedocs.io/en/latest/)
+[![Binder](https://terrarium.evidencepub.io/badge_logo.svg)](https://terrarium.evidencepub.io/v2/gh/KuantumBS/grikod/HEAD)
+[![PyPI version](https://badge.fury.io/py/grikod.svg)](https://badge.fury.io/py/grikod)
+[![PyPI Downloads](https://static.pepy.tech/badge/grikod)](https://pepy.tech/projects/grikod)
+
+---
+
+<p align="left">
+    <table>
+        <tr>
+            <td style="text-align: center;">PyPI</td>
+            <td style="text-align: center;">
+                <a href="https://pypi.org/project/grikod/">
+                    <img src="https://badge.fury.io/py/grikod.svg" alt="PyPI version" height="18"/>
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: center;">Conda</td>
+            <td style="text-align: center;">
+                <a href="https://anaconda.org/bilgi/grikod">
+                    <img src="https://anaconda.org/bilgi/grikod/badges/version.svg" alt="conda-forge version" height="18"/>
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: center;">DOI</td>
+            <td style="text-align: center;">
+                <a href="https://doi.org/10.5281/zenodo.12731345">
+                    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.12731345.svg" alt="DOI" height="18"/>
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: center;">License: MIT</td>
+            <td style="text-align: center;">
+                <a href="https://opensource.org/licenses/MIT">
+                    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License" height="18"/>
+                </a>
+            </td>
+        </tr>
+    </table>
+</p>
+
+---
+
 A Python library for converting binary numbers to Gray Code with ease.
 
 ---
